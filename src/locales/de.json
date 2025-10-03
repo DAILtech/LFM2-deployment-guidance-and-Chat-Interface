@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "LFM2-350M Interaktiver Chat",
+    "description": "Willkommen zur **LiquidAI LFM2-350M** Chat-Oberfläche! Dies ist ein effizientes Sprachmodell, das speziell für Edge-KI entwickelt wurde.",
+    "features": {
+      "title": "**Hauptmerkmale**:",
+      "fast_inference": "🚀 Schnelle Inferenz - 3x schnelleres Training",
+      "multilingual": "🌍 Mehrsprachige Unterstützung - Unterstützt 8 Sprachen einschließlich Deutsch, Englisch, usw.",
+      "smart_chat": "💡 Intelligenter Chat - Perfekt für kreatives Schreiben, Datenextraktion, RAG-Aufgaben",
+      "edge_optimized": "⚡ Edge-Optimiert - Effizient auf CPU/GPU/NPU",
+      "beautiful_ui": "🎨 Schöne Benutzeroberfläche - Moderne Gradio-Web-Oberfläche",
+      "easy_setup": "🔧 Einfache Einrichtung - Ein-Klick-Installation und -Bereitstellung"
+    }
+  },
+  "chat": {
+    "title": "💬 Chat-Verlauf",
+    "input_placeholder": "Geben Sie Ihre Nachricht ein... (unterstützt mehrsprachige Eingabe)",
+    "send_button": "📤 Senden",
+    "clear_button": "🗑️ Verlauf Löschen",
+    "reload_button": "🔄 Modell Neu Laden",
+    "generating": "Antwort wird generiert...",
+    "model_loading": "🔄 LFM2-350M Modell wird geladen...",
+    "model_loaded": "✅ Modell erfolgreich geladen!",
+    "model_error": "❌ Modelladefehler",
+    "no_model": "❌ Modell nicht geladen. Bitte laden Sie das Modell zuerst neu.",
+    "generation_error": "❌ Generierungsfehler",
+    "empty_message": "Bitte geben Sie eine Nachricht ein",
+    "thinking": "🤔 Nachdenken..."
+  },
+  "settings": {
+    "title": "⚙️ Einstellungen",
+    "language": {
+      "title": "🌍 Language / Sprachauswahl",
+      "current": "Aktuelle Sprache"
+    },
+    "system_prompt": {
+      "title": "System-Prompt",
+      "placeholder": "Sie sind ein hilfreicher Assistent, der von Liquid AI trainiert wurde. Bitte antworten Sie genau und hilfreich.",
+      "default": "Sie sind ein hilfreicher Assistent, der von Liquid AI trainiert wurde. Bitte antworten Sie genau und hilfreich."
+    },
+    "parameters": {
+      "temperature": {
+        "label": "🌡️ Temperature (Kreativität)",
+        "info": "Höhere Werte machen die Ausgabe kreativer"
+      },
+      "max_tokens": {
+        "label": "📝 Max Tokens (Antwortlänge)",
+        "info": "Maximale Anzahl zu generierender Tokens"
+      },
+      "min_p": {
+        "label": "🎯 Min P (Präzision)",
+        "info": "Kontrolliert die Ausgabepräzision"
+      },
+      "repetition_penalty": {
+        "label": "🔄 Repetition Penalty",
+        "info": "Wiederholenden Inhalt vermeiden"
+      }
+    }
+  },
+  "model_info": {
+    "title": "📊 Modellinformationen",
+    "model": "**Modell**: LiquidAI LFM2-350M",
+    "parameters": "**Parameter**: 354M",
+    "architecture": "**Architektur**: 16 Schichten (10 conv + 6 attention)",
+    "context": "**Kontext**: 32,768 Tokens",
+    "precision": "**Präzision**: bfloat16",
+    "languages": "**Sprachen**: DE, EN, ZH, JA, KO, FR, AR, ES"
+  },
+  "examples": {
+    "title": "💡 Beispielfragen",
+    "questions": [
+      "Hallo! Bitte stellen Sie sich vor",
+      "Was ist künstliche Intelligenz?",
+      "Schreiben Sie ein Gedicht über den Frühling",
+      "Erklären Sie Quantencomputing in einfachen Worten",
+      "Helfen Sie mir, eine Python-Funktion zur Berechnung von Fibonacci-Zahlen zu schreiben",
+      "Was sind die Hauptunterschiede zwischen maschinellem Lernen und Deep Learning?"
+    ]
+  },
+  "status": {
+    "online": "🟢 Online",
+    "offline": "🔴 Offline",
+    "loading": "🟡 Lädt...",
+    "ready": "✅ Bereit",
+    "error": "❌ Fehler"
+  },
+  "notifications": {
+    "language_changed": "Sprache auf Deutsch geändert",
+    "model_reloaded": "Modell erfolgreich neu geladen",
+    "history_cleared": "Chat-Verlauf gelöscht",
+    "settings_saved": "Einstellungen gespeichert",
+    "copy_success": "In die Zwischenablage kopiert",
+    "copy_error": "Kopieren fehlgeschlagen"
+  },
+  "help": {
+    "title": "📚 Hilfe und Dokumentation",
+    "deployment_guide": "📖 Bereitstellungshandbuch",
+    "examples": "💡 Nutzungsbeispiele",
+    "github": "🔗 GitHub-Repository",
+    "model_card": "🤖 Modellkarte"
+  }
+}

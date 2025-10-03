@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "LFM2-350M Interactive Chat",
+    "description": "Welcome to **LiquidAI LFM2-350M** Chat Interface! This is an efficient language model designed specifically for edge AI.",
+    "features": {
+      "title": "**Key Features**:",
+      "fast_inference": "🚀 Fast Inference - 3x training speed improvement",
+      "multilingual": "🌍 Multilingual Support - Supports 8 languages including Chinese, English, etc.",
+      "smart_chat": "💡 Smart Chat - Perfect for creative writing, data extraction, RAG tasks",
+      "edge_optimized": "⚡ Edge Optimized - Efficient on CPU/GPU/NPU",
+      "beautiful_ui": "🎨 Beautiful UI - Modern Gradio web interface",
+      "easy_setup": "🔧 Easy Setup - One-click installation and deployment"
+    }
+  },
+  "chat": {
+    "title": "💬 Chat History",
+    "input_placeholder": "Enter your message... (supports multilingual input)",
+    "send_button": "📤 Send",
+    "clear_button": "🗑️ Clear History",
+    "reload_button": "🔄 Reload Model",
+    "generating": "Generating response...",
+    "model_loading": "🔄 Loading LFM2-350M model...",
+    "model_loaded": "✅ Model loaded successfully!",
+    "model_error": "❌ Error loading model",
+    "no_model": "❌ Model not loaded. Please reload the model first.",
+    "generation_error": "❌ Generation error",
+    "empty_message": "Please enter a message",
+    "thinking": "🤔 Thinking..."
+  },
+  "settings": {
+    "title": "⚙️ Settings",
+    "language": {
+      "title": "🌍 Language / 语言选择",
+      "current": "Current Language"
+    },
+    "system_prompt": {
+      "title": "System Prompt",
+      "placeholder": "You are a helpful assistant trained by Liquid AI. Please respond accurately and helpfully.",
+      "default": "You are a helpful assistant trained by Liquid AI. Please respond accurately and helpfully."
+    },
+    "parameters": {
+      "temperature": {
+        "label": "🌡️ Temperature (Creativity)",
+        "info": "Higher values make output more creative"
+      },
+      "max_tokens": {
+        "label": "📝 Max Tokens (Response Length)",
+        "info": "Maximum number of tokens to generate"
+      },
+      "min_p": {
+        "label": "🎯 Min P (Precision)",
+        "info": "Controls output precision"
+      },
+      "repetition_penalty": {
+        "label": "🔄 Repetition Penalty",
+        "info": "Avoid repetitive content"
+      }
+    }
+  },
+  "model_info": {
+    "title": "📊 Model Information",
+    "model": "**Model**: LiquidAI LFM2-350M",
+    "parameters": "**Parameters**: 354M",
+    "architecture": "**Architecture**: 16 layers (10conv+6attn)",
+    "context": "**Context**: 32,768 tokens",
+    "precision": "**Precision**: bfloat16",
+    "languages": "**Languages**: EN, ZH, JA, KO, FR, DE, AR, ES"
+  },
+  "examples": {
+    "title": "💡 Example Questions",
+    "questions": [
+      "Hello! Please introduce yourself",
+      "What is artificial intelligence?",
+      "Write a poem about spring",
+      "Explain quantum computing in simple terms",
+      "Help me write a Python function to calculate Fibonacci numbers",
+      "What are the key differences between machine learning and deep learning?"
+    ]
+  },
+  "status": {
+    "online": "🟢 Online",
+    "offline": "🔴 Offline",
+    "loading": "🟡 Loading...",
+    "ready": "✅ Ready",
+    "error": "❌ Error"
+  },
+  "notifications": {
+    "language_changed": "Language changed to English",
+    "model_reloaded": "Model reloaded successfully",
+    "history_cleared": "Chat history cleared",
+    "settings_saved": "Settings saved",
+    "copy_success": "Copied to clipboard",
+    "copy_error": "Failed to copy"
+  },
+  "help": {
+    "title": "📚 Help & Documentation",
+    "deployment_guide": "📖 Deployment Guide",
+    "examples": "💡 Usage Examples",
+    "github": "🔗 GitHub Repository",
+    "model_card": "🤖 Model Card"
+  }
+}

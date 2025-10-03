@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "LFM2-350M Chat Interactivo",
+    "description": "¡Bienvenido a la interfaz de chat **LiquidAI LFM2-350M**! Este es un modelo de lenguaje eficiente diseñado específicamente para IA edge.",
+    "features": {
+      "title": "**Características principales**:",
+      "fast_inference": "🚀 Inferencia Rápida - Entrenamiento 3x más rápido",
+      "multilingual": "🌍 Soporte Multiidioma - Soporta 8 idiomas incluyendo español, inglés, etc.",
+      "smart_chat": "💡 Chat Inteligente - Perfecto para escritura creativa, extracción de datos, tareas RAG",
+      "edge_optimized": "⚡ Optimizado para Edge - Eficiente en CPU/GPU/NPU",
+      "beautiful_ui": "🎨 Interfaz Hermosa - Interfaz web Gradio moderna",
+      "easy_setup": "🔧 Configuración Fácil - Instalación y despliegue con un clic"
+    }
+  },
+  "chat": {
+    "title": "💬 Historial de Chat",
+    "input_placeholder": "Ingresa tu mensaje... (soporta entrada multiidioma)",
+    "send_button": "📤 Enviar",
+    "clear_button": "🗑️ Limpiar Historial",
+    "reload_button": "🔄 Recargar Modelo",
+    "generating": "Generando respuesta...",
+    "model_loading": "🔄 Cargando modelo LFM2-350M...",
+    "model_loaded": "✅ ¡Modelo cargado exitosamente!",
+    "model_error": "❌ Error al cargar el modelo",
+    "no_model": "❌ Modelo no cargado. Por favor recarga el modelo primero.",
+    "generation_error": "❌ Error de generación",
+    "empty_message": "Por favor ingresa un mensaje",
+    "thinking": "🤔 Pensando..."
+  },
+  "settings": {
+    "title": "⚙️ Configuraciones",
+    "language": {
+      "title": "🌍 Language / Selección de Idioma",
+      "current": "Idioma Actual"
+    },
+    "system_prompt": {
+      "title": "Prompt del Sistema",
+      "placeholder": "Eres un asistente útil entrenado por Liquid AI. Por favor responde de manera precisa y útil.",
+      "default": "Eres un asistente útil entrenado por Liquid AI. Por favor responde de manera precisa y útil."
+    },
+    "parameters": {
+      "temperature": {
+        "label": "🌡️ Temperature (Creatividad)",
+        "info": "Valores más altos hacen la salida más creativa"
+      },
+      "max_tokens": {
+        "label": "📝 Max Tokens (Longitud de Respuesta)",
+        "info": "Número máximo de tokens a generar"
+      },
+      "min_p": {
+        "label": "🎯 Min P (Precisión)",
+        "info": "Controla la precisión de salida"
+      },
+      "repetition_penalty": {
+        "label": "🔄 Repetition Penalty",
+        "info": "Evitar contenido repetitivo"
+      }
+    }
+  },
+  "model_info": {
+    "title": "📊 Información del Modelo",
+    "model": "**Modelo**: LiquidAI LFM2-350M",
+    "parameters": "**Parámetros**: 354M",
+    "architecture": "**Arquitectura**: 16 capas (10 conv + 6 atención)",
+    "context": "**Contexto**: 32,768 tokens",
+    "precision": "**Precisión**: bfloat16",
+    "languages": "**Idiomas**: ES, EN, ZH, JA, KO, FR, DE, AR"
+  },
+  "examples": {
+    "title": "💡 Preguntas de Ejemplo",
+    "questions": [
+      "¡Hola! Por favor preséntate",
+      "¿Qué es la inteligencia artificial?",
+      "Escribe un poema sobre la primavera",
+      "Explica la computación cuántica en términos simples",
+      "Ayúdame a escribir una función Python para calcular números de Fibonacci",
+      "¿Cuáles son las principales diferencias entre machine learning y deep learning?"
+    ]
+  },
+  "status": {
+    "online": "🟢 En Línea",
+    "offline": "🔴 Desconectado",
+    "loading": "🟡 Cargando...",
+    "ready": "✅ Listo",
+    "error": "❌ Error"
+  },
+  "notifications": {
+    "language_changed": "Idioma cambiado a español",
+    "model_reloaded": "Modelo recargado exitosamente",
+    "history_cleared": "Historial de chat limpiado",
+    "settings_saved": "Configuraciones guardadas",
+    "copy_success": "Copiado al portapapeles",
+    "copy_error": "Error al copiar"
+  },
+  "help": {
+    "title": "📚 Ayuda y Documentación",
+    "deployment_guide": "📖 Guía de Despliegue",
+    "examples": "💡 Ejemplos de Uso",
+    "github": "🔗 Repositorio GitHub",
+    "model_card": "🤖 Tarjeta del Modelo"
+  }
+}

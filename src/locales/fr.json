@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "LFM2-350M Chat Interactif",
+    "description": "Bienvenue dans l'interface de chat **LiquidAI LFM2-350M** ! C'est un modèle de langage efficace conçu spécifiquement pour l'IA edge.",
+    "features": {
+      "title": "**Caractéristiques principales** :",
+      "fast_inference": "🚀 Inférence Rapide - Entraînement 3x plus rapide",
+      "multilingual": "🌍 Support Multilingue - Supporte 8 langues dont le français, l'anglais, etc.",
+      "smart_chat": "💡 Chat Intelligent - Parfait pour l'écriture créative, l'extraction de données, les tâches RAG",
+      "edge_optimized": "⚡ Optimisé Edge - Efficace sur CPU/GPU/NPU",
+      "beautiful_ui": "🎨 Interface Magnifique - Interface web Gradio moderne",
+      "easy_setup": "🔧 Installation Facile - Installation et déploiement en un clic"
+    }
+  },
+  "chat": {
+    "title": "💬 Historique des Conversations",
+    "input_placeholder": "Entrez votre message... (supporte l'entrée multilingue)",
+    "send_button": "📤 Envoyer",
+    "clear_button": "🗑️ Effacer l'Historique",
+    "reload_button": "🔄 Recharger le Modèle",
+    "generating": "Génération de la réponse...",
+    "model_loading": "🔄 Chargement du modèle LFM2-350M...",
+    "model_loaded": "✅ Modèle chargé avec succès !",
+    "model_error": "❌ Erreur de chargement du modèle",
+    "no_model": "❌ Modèle non chargé. Veuillez d'abord recharger le modèle.",
+    "generation_error": "❌ Erreur de génération",
+    "empty_message": "Veuillez entrer un message",
+    "thinking": "🤔 Réflexion en cours..."
+  },
+  "settings": {
+    "title": "⚙️ Paramètres",
+    "language": {
+      "title": "🌍 Language / Sélection de Langue",
+      "current": "Langue Actuelle"
+    },
+    "system_prompt": {
+      "title": "Prompt Système",
+      "placeholder": "Vous êtes un assistant utile entraîné par Liquid AI. Veuillez répondre de manière précise et utile.",
+      "default": "Vous êtes un assistant utile entraîné par Liquid AI. Veuillez répondre de manière précise et utile."
+    },
+    "parameters": {
+      "temperature": {
+        "label": "🌡️ Temperature (Créativité)",
+        "info": "Les valeurs plus élevées rendent la sortie plus créative"
+      },
+      "max_tokens": {
+        "label": "📝 Max Tokens (Longueur de Réponse)",
+        "info": "Nombre maximum de tokens à générer"
+      },
+      "min_p": {
+        "label": "🎯 Min P (Précision)",
+        "info": "Contrôle la précision de sortie"
+      },
+      "repetition_penalty": {
+        "label": "🔄 Répétition Penalty",
+        "info": "Éviter le contenu répétitif"
+      }
+    }
+  },
+  "model_info": {
+    "title": "📊 Informations sur le Modèle",
+    "model": "**Modèle** : LiquidAI LFM2-350M",
+    "parameters": "**Paramètres** : 354M",
+    "architecture": "**Architecture** : 16 couches (10 conv + 6 attention)",
+    "context": "**Contexte** : 32,768 tokens",
+    "precision": "**Précision** : bfloat16",
+    "languages": "**Langues** : FR, EN, ZH, JA, KO, DE, AR, ES"
+  },
+  "examples": {
+    "title": "💡 Questions d'Exemple",
+    "questions": [
+      "Bonjour ! Veuillez vous présenter",
+      "Qu'est-ce que l'intelligence artificielle ?",
+      "Écrivez un poème sur le printemps",
+      "Expliquez l'informatique quantique en termes simples",
+      "Aidez-moi à écrire une fonction Python pour calculer les nombres de Fibonacci",
+      "Quelles sont les principales différences entre l'apprentissage automatique et l'apprentissage profond ?"
+    ]
+  },
+  "status": {
+    "online": "🟢 En Ligne",
+    "offline": "🔴 Hors Ligne",
+    "loading": "🟡 Chargement...",
+    "ready": "✅ Prêt",
+    "error": "❌ Erreur"
+  },
+  "notifications": {
+    "language_changed": "Langue changée en français",
+    "model_reloaded": "Modèle rechargé avec succès",
+    "history_cleared": "Historique des conversations effacé",
+    "settings_saved": "Paramètres sauvegardés",
+    "copy_success": "Copié dans le presse-papiers",
+    "copy_error": "Échec de la copie"
+  },
+  "help": {
+    "title": "📚 Aide et Documentation",
+    "deployment_guide": "📖 Guide de Déploiement",
+    "examples": "💡 Exemples d'Utilisation",
+    "github": "🔗 Dépôt GitHub",
+    "model_card": "🤖 Carte du Modèle"
+  }
+}

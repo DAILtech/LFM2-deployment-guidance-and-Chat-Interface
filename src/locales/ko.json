@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "LFM2-350M 인터랙티브 채팅",
+    "description": "**LiquidAI LFM2-350M** 채팅 인터페이스에 오신 것을 환영합니다! 엣지 AI 전용으로 설계된 효율적인 언어 모델입니다.",
+    "features": {
+      "title": "**주요 기능**:",
+      "fast_inference": "🚀 빠른 추론 - 3배 빠른 훈련 속도",
+      "multilingual": "🌍 다국어 지원 - 한국어, 영어 등 8개 언어 지원",
+      "smart_chat": "💡 스마트 채팅 - 창의적 글쓰기, 데이터 추출, RAG 작업에 완벽",
+      "edge_optimized": "⚡ 엣지 최적화 - CPU/GPU/NPU에서 효율적 실행",
+      "beautiful_ui": "🎨 아름다운 UI - 모던한 Gradio 웹 인터페이스",
+      "easy_setup": "🔧 간편 설치 - 원클릭 설치 및 배포"
+    }
+  },
+  "chat": {
+    "title": "💬 채팅 기록",
+    "input_placeholder": "메시지를 입력하세요... (다국어 입력 지원)",
+    "send_button": "📤 전송",
+    "clear_button": "🗑️ 기록 지우기",
+    "reload_button": "🔄 모델 재로드",
+    "generating": "응답 생성 중...",
+    "model_loading": "🔄 LFM2-350M 모델 로딩 중...",
+    "model_loaded": "✅ 모델 로드 성공!",
+    "model_error": "❌ 모델 로드 오류",
+    "no_model": "❌ 모델이 로드되지 않았습니다. 먼저 모델을 다시 로드하세요.",
+    "generation_error": "❌ 생성 오류",
+    "empty_message": "메시지를 입력하세요",
+    "thinking": "🤔 생각 중..."
+  },
+  "settings": {
+    "title": "⚙️ 매개변수 설정",
+    "language": {
+      "title": "🌍 Language / 언어 선택",
+      "current": "현재 언어"
+    },
+    "system_prompt": {
+      "title": "시스템 프롬프트",
+      "placeholder": "당신은 Liquid AI에서 훈련된 도움이 되는 어시스턴트입니다. 정확하고 도움이 되는 답변을 해주세요.",
+      "default": "당신은 Liquid AI에서 훈련된 도움이 되는 어시스턴트입니다. 정확하고 도움이 되는 답변을 해주세요."
+    },
+    "parameters": {
+      "temperature": {
+        "label": "🌡️ Temperature (창의성)",
+        "info": "값이 높을수록 더 창의적"
+      },
+      "max_tokens": {
+        "label": "📝 Max Tokens (응답 길이)",
+        "info": "생성할 최대 토큰 수"
+      },
+      "min_p": {
+        "label": "🎯 Min P (정밀도)",
+        "info": "출력 정밀도 제어"
+      },
+      "repetition_penalty": {
+        "label": "🔄 Repetition Penalty",
+        "info": "반복 콘텐츠 방지"
+      }
+    }
+  },
+  "model_info": {
+    "title": "📊 모델 정보",
+    "model": "**모델**: LiquidAI LFM2-350M",
+    "parameters": "**매개변수**: 354M",
+    "architecture": "**아키텍처**: 16층 (10 컨볼루션 + 6 어텐션)",
+    "context": "**컨텍스트**: 32,768 토큰",
+    "precision": "**정밀도**: bfloat16",
+    "languages": "**지원 언어**: 한, 영, 중, 일, 프, 독, 아, 서"
+  },
+  "examples": {
+    "title": "💡 예시 질문",
+    "questions": [
+      "안녕하세요! 자기소개를 해주세요",
+      "인공지능이 무엇인가요?",
+      "봄에 관한 시를 써주세요",
+      "양자 컴퓨팅을 간단히 설명해주세요",
+      "피보나치 수열을 계산하는 Python 함수를 작성해주세요",
+      "머신러닝과 딥러닝의 주요 차이점은 무엇인가요?"
+    ]
+  },
+  "status": {
+    "online": "🟢 온라인",
+    "offline": "🔴 오프라인",
+    "loading": "🟡 로딩 중...",
+    "ready": "✅ 준비 완료",
+    "error": "❌ 오류"
+  },
+  "notifications": {
+    "language_changed": "언어가 한국어로 변경되었습니다",
+    "model_reloaded": "모델 재로드 성공",
+    "history_cleared": "채팅 기록이 지워졌습니다",
+    "settings_saved": "설정이 저장되었습니다",
+    "copy_success": "클립보드에 복사됨",
+    "copy_error": "복사 실패"
+  },
+  "help": {
+    "title": "📚 도움말 및 문서",
+    "deployment_guide": "📖 배포 가이드",
+    "examples": "💡 사용 예시",
+    "github": "🔗 GitHub 저장소",
+    "model_card": "🤖 모델 카드"
+  }
+}

@@ -1,0 +1,11 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.55.0
+gradio>=4.0.0
+accelerate>=0.21.0
+huggingface_hub>=0.16.0
+
+# Optional dependencies
+# flash-attn>=2.0.0  # Uncomment for GPU acceleration (requires compatible hardware)
+# bitsandbytes>=0.41.0  # Uncomment for quantization support
+

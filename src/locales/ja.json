@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "LFM2-350M インタラクティブチャット",
+    "description": "**LiquidAI LFM2-350M** チャットインターフェースへようこそ！これはエッジAI専用に設計された効率的な言語モデルです。",
+    "features": {
+      "title": "**主な機能**：",
+      "fast_inference": "🚀 高速推論 - 3倍高速なトレーニング",
+      "multilingual": "🌍 多言語サポート - 日本語、英語など8言語対応",
+      "smart_chat": "💡 スマートチャット - クリエイティブライティング、データ抽出、RAGタスクに最適",
+      "edge_optimized": "⚡ エッジ最適化 - CPU/GPU/NPUで効率的動作",
+      "beautiful_ui": "🎨 美しいUI - モダンなGradioウェブインターフェース",
+      "easy_setup": "🔧 簡単セットアップ - ワンクリックインストールとデプロイメント"
+    }
+  },
+  "chat": {
+    "title": "💬 チャット履歴",
+    "input_placeholder": "メッセージを入力してください... (多言語入力対応)",
+    "send_button": "📤 送信",
+    "clear_button": "🗑️ 履歴クリア",
+    "reload_button": "🔄 モデル再読み込み",
+    "generating": "応答を生成中...",
+    "model_loading": "🔄 LFM2-350Mモデルを読み込み中...",
+    "model_loaded": "✅ モデル読み込み成功！",
+    "model_error": "❌ モデル読み込みエラー",
+    "no_model": "❌ モデルが読み込まれていません。まずモデルを再読み込みしてください。",
+    "generation_error": "❌ 生成エラー",
+    "empty_message": "メッセージを入力してください",
+    "thinking": "🤔 考え中..."
+  },
+  "settings": {
+    "title": "⚙️ パラメータ設定",
+    "language": {
+      "title": "🌍 Language / 言語選択",
+      "current": "現在の言語"
+    },
+    "system_prompt": {
+      "title": "システムプロンプト",
+      "placeholder": "あなたはLiquid AIによって訓練された有用なアシスタントです。正確で役立つ回答をしてください。",
+      "default": "あなたはLiquid AIによって訓練された有用なアシスタントです。正確で役立つ回答をしてください。"
+    },
+    "parameters": {
+      "temperature": {
+        "label": "🌡️ Temperature (創造性)",
+        "info": "値が高いほど創造的になります"
+      },
+      "max_tokens": {
+        "label": "📝 Max Tokens (応答の長さ)",
+        "info": "生成する最大トークン数"
+      },
+      "min_p": {
+        "label": "🎯 Min P (精度)",
+        "info": "出力の精度を制御"
+      },
+      "repetition_penalty": {
+        "label": "🔄 Repetition Penalty",
+        "info": "繰り返しコンテンツを回避"
+      }
+    }
+  },
+  "model_info": {
+    "title": "📊 モデル情報",
+    "model": "**モデル**: LiquidAI LFM2-350M",
+    "parameters": "**パラメータ数**: 354M",
+    "architecture": "**アーキテクチャ**: 16層（10畳み込み+6注意力）",
+    "context": "**コンテキスト**: 32,768トークン",
+    "precision": "**精度**: bfloat16",
+    "languages": "**対応言語**: 日、英、中、韓、仏、独、アラビア、西"
+  },
+  "examples": {
+    "title": "💡 例題",
+    "questions": [
+      "こんにちは！自己紹介をお願いします",
+      "人工知能とは何ですか？",
+      "春についての詩を書いてください",
+      "量子コンピューティングを簡単に説明してください",
+      "フィボナッチ数列を計算するPython関数を書いてください",
+      "機械学習と深層学習の主な違いは何ですか？"
+    ]
+  },
+  "status": {
+    "online": "🟢 オンライン",
+    "offline": "🔴 オフライン",
+    "loading": "🟡 読み込み中...",
+    "ready": "✅ 準備完了",
+    "error": "❌ エラー"
+  },
+  "notifications": {
+    "language_changed": "言語が日本語に変更されました",
+    "model_reloaded": "モデル再読み込み成功",
+    "history_cleared": "チャット履歴をクリアしました",
+    "settings_saved": "設定が保存されました",
+    "copy_success": "クリップボードにコピーしました",
+    "copy_error": "コピーに失敗しました"
+  },
+  "help": {
+    "title": "📚 ヘルプとドキュメント",
+    "deployment_guide": "📖 デプロイメントガイド",
+    "examples": "💡 使用例",
+    "github": "🔗 GitHubリポジトリ",
+    "model_card": "🤖 モデルカード"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "app": {
+    "title": "LFM2-350M 交互式聊天",
+    "description": "欢迎使用 **LiquidAI LFM2-350M** 聊天界面！这是一个专为边缘AI设计的高效语言模型。",
+    "features": {
+      "title": "**特色功能**：",
+      "fast_inference": "🚀 超快推理 - 训练速度提升3倍",
+      "multilingual": "🌍 多语言支持 - 支持中文、英文等8种语言",
+      "smart_chat": "💡 智能对话 - 适合创意写作、数据提取、RAG等任务",
+      "edge_optimized": "⚡ 边缘优化 - 在CPU/GPU/NPU上高效运行",
+      "beautiful_ui": "🎨 精美界面 - 现代化Gradio网页界面",
+      "easy_setup": "🔧 简易设置 - 一键安装和部署"
+    }
+  },
+  "chat": {
+    "title": "💬 聊天记录",
+    "input_placeholder": "请输入您的消息... (支持多语言输入)",
+    "send_button": "📤 发送",
+    "clear_button": "🗑️ 清除历史",
+    "reload_button": "🔄 重载模型",
+    "generating": "正在生成回复...",
+    "model_loading": "🔄 正在加载LFM2-350M模型...",
+    "model_loaded": "✅ 模型加载成功！",
+    "model_error": "❌ 模型加载错误",
+    "no_model": "❌ 模型未加载，请先重新加载模型。",
+    "generation_error": "❌ 生成错误",
+    "empty_message": "请输入消息",
+    "thinking": "🤔 思考中..."
+  },
+  "settings": {
+    "title": "⚙️ 参数设置",
+    "language": {
+      "title": "🌍 Language / 语言选择",
+      "current": "当前语言"
+    },
+    "system_prompt": {
+      "title": "系统提示 (System Prompt)",
+      "placeholder": "你是一个由Liquid AI训练的有用助手。请准确、有帮助地回答问题。",
+      "default": "你是一个由Liquid AI训练的有用助手。请用简洁、准确的方式回答问题。"
+    },
+    "parameters": {
+      "temperature": {
+        "label": "🌡️ Temperature (创造性)",
+        "info": "值越高越有创造性"
+      },
+      "max_tokens": {
+        "label": "📝 Max Tokens (回复长度)",
+        "info": "最大生成token数"
+      },
+      "min_p": {
+        "label": "🎯 Min P (精准度)",
+        "info": "控制输出的精准度"
+      },
+      "repetition_penalty": {
+        "label": "🔄 Repetition Penalty",
+        "info": "避免重复内容"
+      }
+    }
+  },
+  "model_info": {
+    "title": "📊 模型信息",
+    "model": "**模型**: LiquidAI LFM2-350M",
+    "parameters": "**参数量**: 354M",
+    "architecture": "**架构**: 16层（10个卷积层+6个注意力层）",
+    "context": "**上下文**: 32,768 tokens",
+    "precision": "**精度**: bfloat16",
+    "languages": "**支持语言**: 中、英、日、韩、法、德、阿、西"
+  },
+  "examples": {
+    "title": "💡 示例问题",
+    "questions": [
+      "你好！请介绍一下自己",
+      "什么是人工智能？",
+      "请写一首关于春天的诗",
+      "用简单的话解释量子计算",
+      "帮我写一个Python函数来计算斐波那契数列",
+      "机器学习和深度学习的主要区别是什么？"
+    ]
+  },
+  "status": {
+    "online": "🟢 在线",
+    "offline": "🔴 离线",
+    "loading": "🟡 加载中...",
+    "ready": "✅ 就绪",
+    "error": "❌ 错误"
+  },
+  "notifications": {
+    "language_changed": "语言已切换为中文",
+    "model_reloaded": "模型重载成功",
+    "history_cleared": "聊天记录已清除",
+    "settings_saved": "设置已保存",
+    "copy_success": "已复制到剪贴板",
+    "copy_error": "复制失败"
+  },
+  "help": {
+    "title": "📚 帮助和文档",
+    "deployment_guide": "📖 部署指南",
+    "examples": "💡 使用示例",
+    "github": "🔗 GitHub仓库",
+    "model_card": "🤖 模型卡片"
+  }
+}
